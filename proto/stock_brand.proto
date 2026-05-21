@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+package stock;
+
+option go_package = "github.com/Code0716/stock-price-repository/pb;pb";
+
+// StockBrand represents a stock brand (銘柄)
+message StockBrand {
+  string id = 1;
+  string ticker_symbol = 2;
+  string name = 3;
+  string market_code = 4;
+  string market_name = 5;
+  string sector33_code = 6;
+  string sector33_code_name = 7;
+  string sector17_code = 8;
+  string sector17_code_name = 9;
+  string created_at = 10; // RFC3339
+  string updated_at = 11; // RFC3339
+}
